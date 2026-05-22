@@ -1,0 +1,12 @@
+2026-05-21T21:33:23.187+07:00  INFO 3296 --- [Bai04] [restartedMain] com.example.bai04.Bai04Application       : Starting Bai04Application using Java 17.0.18 with PID 3296 (D:\Java_211\Ss07\Bai04\build\classes\java\main started by ADMIN in D:\Java_211\Ss07\Bai04)
+2026-05-21T21:33:23.188+07:00  INFO 3296 --- [Bai04] [restartedMain] com.example.bai04.Bai04Application       : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T21:33:23.217+07:00  INFO 3296 --- [Bai04] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-21T21:33:23.217+07:00  INFO 3296 --- [Bai04] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-21T21:33:23.769+07:00  INFO 3296 --- [Bai04] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-21T21:33:23.775+07:00  INFO 3296 --- [Bai04] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T21:33:23.775+07:00  INFO 3296 --- [Bai04] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-05-21T21:33:23.799+07:00  INFO 3296 --- [Bai04] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-21T21:33:23.799+07:00  INFO 3296 --- [Bai04] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 579 ms
+2026-05-21T21:33:24.055+07:00  INFO 3296 --- [Bai04] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-05-21T21:33:24.074+07:00  INFO 3296 --- [Bai04] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-05-21T21:33:24.079+07:00  INFO 3296 --- [Bai04] [restartedMain] com.example.bai04.Bai04Application       : Started Bai04Application in 1.087 seconds (process running for 1.425)
